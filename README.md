@@ -19,9 +19,11 @@ Focused on **C++**, **Python**, **SQL**, **Data Structures & Algorithms**, **Dat
 | Application | Focus | Live Demo | Source |
 | :--- | :--- | :--- | :--- |
 | **SmartStocksy** | Full-Stack Inventory & Operations Platform (MERN) | [Launch App](https://smartstocksy.vercel.app/) | [Repository](https://github.com/Krishgarg11/smartstocksy) |
-| **Visual Exploration Dashboard** | Interactive Café Sales Analytics Suite | [Launch App](https://visual-exploration-dashboard-by-krishgarg11.streamlit.app/) | [Repository](https://github.com/Krishgarg11/visual-exploration-dashboard) |
 | **YOJANA SAATHI AI** | AI & RAG Government Scheme Assistant | [Launch App](https://yojana-saathi-pink.vercel.app/) | [Repository](https://github.com/krishporwal011/YOJANA-SAATHI-) |
+| **Customer Segmentation – RFM Analysis** | RFM Customer Segmentation & Analytics | [Launch App](https://customer-segmentation-rfm-krishgarg.streamlit.app/) | [Repository](https://github.com/Krishgarg11/Customer-Segmentation-RFM) |
 | **To-Do App** | Task Management Web App (GitHub Pages) | [Launch App](https://krishgarg11.github.io/TO-DO-APP/) | [Repository](https://github.com/Krishgarg11/TO-DO-APP) |
+| **House Price Prediction** | ML Regression Pipeline (Scikit-learn) | — | [Repository](https://github.com/Krishgarg11/house-price-prediction) |
+| **Visual Exploration Dashboard** | Interactive Café Sales Analytics Suite | [Launch App](https://visual-exploration-dashboard-by-krishgarg11.streamlit.app/) | [Repository](https://github.com/Krishgarg11/visual-exploration-dashboard) |
 
 ---
 
@@ -80,6 +82,7 @@ Customer segmentation pipeline using Recency, Frequency, and Monetary analysis a
 
 `Python` · `Pandas` · `MySQL` · `Streamlit` · `Plotly`  
 [![GitHub](https://img.shields.io/badge/GitHub-Repo-181717?style=flat-square&logo=github)](https://github.com/Krishgarg11/Customer-Segmentation-RFM)
+[![Live Demo](https://img.shields.io/badge/Live-Demo-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)](https://customer-segmentation-rfm-krishgarg.streamlit.app/)
 
 ---
 
