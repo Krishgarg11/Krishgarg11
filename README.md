@@ -21,6 +21,7 @@ Focused on **C++**, **Python**, **SQL**, **Data Structures & Algorithms**, **Dat
 | **SmartStocksy** | Full-Stack Inventory & Operations Platform (MERN) | [Launch App](https://smartstocksy.vercel.app/) | [Repository](https://github.com/Krishgarg11/smartstocksy) |
 | **Visual Exploration Dashboard** | Interactive Café Sales Analytics Suite | [Launch App](https://visual-exploration-dashboard-by-krishgarg11.streamlit.app/) | [Repository](https://github.com/Krishgarg11/visual-exploration-dashboard) |
 | **YOJANA SAATHI AI** | AI & RAG Government Scheme Assistant | [Launch App](https://yojana-saathi-pink.vercel.app/) | [Repository](https://github.com/krishporwal011/YOJANA-SAATHI-) |
+| **To-Do App** | Task Management Web App (GitHub Pages) | [Launch App](https://krishgarg11.github.io/TO-DO-APP/) | [Repository](https://github.com/Krishgarg11/TO-DO-APP) |
 
 ---
 
@@ -122,6 +123,15 @@ An end-to-end machine learning pipeline predicting residential house prices from
 
 `Python` · `Pandas` · `NumPy` · `Scikit-learn`  
 [![GitHub](https://img.shields.io/badge/GitHub-Repo-181717?style=flat-square&logo=github)](https://github.com/Krishgarg11/house-price-prediction)
+
+---
+
+### 8. To-Do App
+A responsive task management web application for creating, organizing, and tracking daily tasks, built with React and Vite and deployed via GitHub Pages.
+
+`React` · `Vite` · `JavaScript` · `CSS`  
+[![GitHub](https://img.shields.io/badge/GitHub-Repo-181717?style=flat-square&logo=github)](https://github.com/Krishgarg11/TO-DO-APP)
+[![Live Demo](https://img.shields.io/badge/Live-Demo-222222?style=flat-square&logo=githubpages&logoColor=white)](https://krishgarg11.github.io/TO-DO-APP/)
 
 ---
 
