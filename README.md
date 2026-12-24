@@ -24,6 +24,7 @@ Focused on **C++**, **Python**, **SQL**, **Data Structures & Algorithms**, **Dat
 | **To-Do App** | Task Management Web App (GitHub Pages) | [Launch App](https://krishgarg11.github.io/TO-DO-APP/) | [Repository](https://github.com/Krishgarg11/TO-DO-APP) |
 | **House Price Prediction** | ML Regression Pipeline (Scikit-learn) | — | [Repository](https://github.com/Krishgarg11/house-price-prediction) |
 | **Visual Exploration Dashboard** | Interactive Café Sales Analytics Suite | [Launch App](https://visual-exploration-dashboard-by-krishgarg11.streamlit.app/) | [Repository](https://github.com/Krishgarg11/visual-exploration-dashboard) |
+| **Nexus (AI Interview Agent)** | Collaborative AI Interview Assistant (ViCodeathon) | [Launch App](https://vi-co-dathon-defective-debuggers-five.vercel.app/) | [Repository](https://github.com/Krishgarg11/ViCoDathon-DEFECTIVE-DEBUGGERS) |
 
 ---
 
@@ -113,11 +114,12 @@ An AI-powered government scheme assistant providing eligibility guidance, docume
 
 ---
 
-### 6. AI Interview Agent – ViCodeathon
-An AI-powered interview assistant built to simulate structured interview experiences and help candidates practice technical and behavioral questions.
+### 6. Nexus — AI Interview Agent (ViCodeathon)
+An AI-powered interview assistant built in collaboration for ViCodeathon to simulate structured interview experiences and help candidates practice technical and behavioral questions.
 
 `Python` · `AI` · `APIs`  
 [![GitHub](https://img.shields.io/badge/GitHub-Repo-181717?style=flat-square&logo=github)](https://github.com/Krishgarg11/ViCoDathon-DEFECTIVE-DEBUGGERS)
+[![Live Demo](https://img.shields.io/badge/Live-Demo-7c3aed?style=flat-square&logo=vercel)](https://vi-co-dathon-defective-debuggers-five.vercel.app/)
 
 ---
 
