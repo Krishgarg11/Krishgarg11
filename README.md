@@ -145,7 +145,7 @@ An end-to-end machine learning pipeline predicting residential house prices from
 Practicing **Data Structures & Algorithms** and competitive programming on **LeetCode** and **CodeChef**:
 
 - **LeetCode Solutions Archive** — DSA practice repository: [LEETCODE-CSE1341](https://github.com/Krishgarg11/LEETCODE-CSE1341)
-- **CodeChef** — Practicing algorithmic problem solving and contest problems *(profile link placeholder — actual URL to be added)*
+- **CodeChef** — Practicing algorithmic problem solving and contest problems *https://www.codechef.com/users/cse_11341*
 
 ---
 
